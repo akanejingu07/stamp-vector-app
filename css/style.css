@@ -1,0 +1,131 @@
+/* ==========================
+   全体設定
+========================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px;
+  font-family: -apple-system, BlinkMacSystemFont,
+               "Hiragino Kaku Gothic ProN",
+               "Yu Gothic", sans-serif;
+  background-color: #fafafa;
+  color: #333;
+}
+
+/* ==========================
+   レイアウト
+========================== */
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ==========================
+   見出し
+========================== */
+h1 {
+  font-size: 1.6rem;
+  margin-bottom: 32px;
+  letter-spacing: 0.05em;
+}
+
+/* ==========================
+   入力エリア
+========================== */
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+input[type="file"] {
+  margin: 0 auto;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+/* ==========================
+   Canvas表示
+========================== */
+canvas {
+  max-width: 100%;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+/* ==========================
+   ボタン
+========================== */
+button {
+  padding: 12px 24px;
+  font-size: 0.95rem;
+  border-radius: 9999px;
+  border: 1px solid #c40000;
+  background-color: white;
+  color: #c40000;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #c40000;
+  color: white;
+}
+
+/* ==========================
+   ハンコ風アクセント（任意）
+========================== */
+.stamp-note {
+  margin-top: 16px;
+  font-size: 0.8rem;
+  color: #777;
+}
+/* ==========================
+   スマホ対応
+========================== */
+@media (max-width: 600px) {
+
+  body {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+    margin-bottom: 24px;
+  }
+
+  .controls {
+    gap: 16px;
+  }
+
+  input[type="file"] {
+    font-size: 0.9rem;
+  }
+
+  input[type="range"] {
+    height: 32px;
+  }
+
+  canvas {
+    border-radius: 6px;
+  }
+
+  button {
+    width: 100%;
+    padding: 14px 0;
+    font-size: 1rem;
+  }
+
+  .stamp-note {
+    font-size: 0.75rem;
+  }
+}

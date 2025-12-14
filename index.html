@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Stamp Vector App</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <div class="container">
+    <h1>ハンコ風ベクター変換</h1>
+
+    <div class="controls">
+      <input type="file" id="upload" accept="image/*">
+      <input type="range" id="threshold" min="0" max="255" value="150">
+    </div>
+
+    <canvas id="canvas"></canvas>
+
+    <button id="download">SVGをダウンロード</button>
+    <script src="js/potrace.js"></script>
+    <script src="js/main.js"></script>
+    
+    <p class="stamp-note">
+      ※ ブラウザ上で処理され、画像は保存されません
+    </p>
+  </div>
+</body>
+</html>
